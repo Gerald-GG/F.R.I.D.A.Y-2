@@ -1,0 +1,71 @@
+.reactor-sidebar {
+    width: 300px;
+    background: rgba(10, 15, 28, 0.9);
+    border-right: 2px solid #00f0ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 15px;
+    box-shadow: 5px 0 25px rgba(0, 240, 255, 0.15);
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+.reactor-container {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin-bottom: 40px;
+}
+
+.reactor-core {
+    position: absolute;
+    top: 45px; left: 45px; width: 90px; height: 90px;
+    border-radius: 50%;
+    /* Tricolor layout matching specifications: Blue, Orange, Green */
+    background: radial-gradient(circle, #00f0ff 0%, #ff6600 65%, #00ff66 100%);
+    transition: box-shadow 0.5s ease, transform 0.2s ease;
+}
+
+.ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 2px dashed #00f0ff;
+}
+
+.outer-ring {
+    top: 5px; left: 5px; width: 166px; height: 166px;
+    animation: rotateCW 14s linear infinite;
+}
+
+.inner-ring {
+    top: 22px; left: 22px; width: 130px; height: 130px;
+    border-color: #ff6600;
+    animation: rotateCCW 9s linear infinite;
+}
+
+.telemetry-readouts {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.metric {
+    background: rgba(25, 35, 60, 0.4);
+    border: 1px solid rgba(0, 240, 255, 0.15);
+    padding: 12px;
+    font-size: 12px;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    color: #e2e8f0;
+}
+
+.metric span {
+    font-weight: bold;
+    color: #00f0ff;
+}
+
+@keyframes rotateCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes rotateCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }

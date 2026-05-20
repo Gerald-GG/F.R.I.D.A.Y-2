@@ -1,0 +1,25 @@
+# Environments & Shims
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Database Storage Engine
+friday.db
+*.db-shm
+*.db-wal
+
+# Heavy Speech Recognition/Language Models
+model/
+models/
+vosk-model-*/
+
+# Node Dependency Trees
+node_modules/
+.pnp
+.pnp.js
+
+# Production Build Directories
+dist/
+build/
+.cache/
